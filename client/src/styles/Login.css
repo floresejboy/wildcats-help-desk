@@ -1,0 +1,107 @@
+.login-container {
+    display: flex;
+    flex-direction: column;
+    height: 90vh;
+    padding: 4vw 0;
+    align-items: center;
+    background-color: maroon;
+}
+
+.login-container form {
+    display: flex;
+    flex-direction: column;
+    width: 40%;
+    padding: 3vw 0 4vw 0; /* Adjusted padding */
+    border-radius: 1vw;
+    align-items: center;
+    background-color: #FFF;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.25);
+}
+
+.login-container h1 {
+    margin: 0;
+    margin-top: 1vw;
+    margin-bottom: 0.5vw;
+    font-size: 2vw;
+    color: maroon;
+}
+
+.login-container p {
+    margin: 0;
+    margin-bottom: 2vw;
+    font-size: 1.2vw;
+}
+
+.login-container hr {
+    width: 60%;
+    margin-bottom: 2vw;
+    border-top: 0.2vw solid maroon;
+}
+
+.login-input {
+    display: flex;
+    margin-bottom: 1vw;
+    align-items: center;
+    gap: 1vw;
+}
+
+.login-input .input-label {
+    display: flex;
+    width: 8vw;
+    align-items: center;
+    gap: 0.5vw;
+    font-size: 1.1vw;
+}
+
+.login-input img {
+    width: 1.5vw;
+}
+
+.login-input label {
+    font-weight: 600;
+}
+
+.login-input input, .login-input select {
+    padding: 0.5vw;
+    border: 1px solid black;
+    border-radius: 0.5vw;
+    font-size: 1.1vw;
+    background-color: #EEE;
+    width: 15vw;
+}
+
+.login-input input:focus, .login-input select:focus {
+    background-color: white;
+}
+
+.login-buttons {
+    display: flex;
+    margin-top: 4vw;
+    align-items: center;
+    justify-content: center;
+    gap: 1vw;
+}
+
+.login-buttons button {
+    cursor: pointer;
+    font-size: 1.1vw;
+    font-weight: 600;
+    border-radius: 0.5vw;
+}
+
+.login-buttons button.primary {
+    padding: 0.6vw 2vw;
+    border: none;
+    background-color: maroon;
+    color: white;
+}
+
+.login-buttons button.secondary {
+    padding: 0.5vw 1vw;
+    border: 0.2vw solid maroon;
+    background-color: white;
+    color: maroon;
+}
+
+.login-buttons button.primary:hover { color: gold; }
+.login-buttons button.secondary:hover { background-color: #DDD; }

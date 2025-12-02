@@ -1,0 +1,84 @@
+.contact-container {
+    display: flex;
+    justify-content: center;
+    padding: 4vw;
+    min-height: 90vh;
+    background-color: #f0f0f0;
+}
+
+.contact-card {
+    width: 40%;
+    background-color: white;
+    padding: 3vw;
+    border-radius: 1vw;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    border-top: 0.5vw solid #F7C301; 
+}
+
+.contact-card h1 {
+    color: maroon;
+    font-size: 2.2vw;
+    margin-bottom: 0.5vw;
+}
+
+.contact-card p {
+    color: #555;
+    font-size: 1.1vw;
+    margin-bottom: 2vw;
+}
+
+.contact-info {
+    background-color: #fff8e1; 
+    padding: 1.5vw;
+    border-radius: 0.5vw;
+    margin-bottom: 2vw;
+    border-left: 4px solid maroon;
+}
+
+.contact-info p {
+    margin: 0.5vw 0;
+    font-size: 1vw;
+    color: maroon;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 1.5vw;
+}
+
+.form-group label {
+    font-weight: bold;
+    color: maroon;
+    margin-bottom: 0.5vw;
+}
+
+.form-group input, .form-group textarea {
+    padding: 0.8vw;
+    border: 1px solid #ccc;
+    border-radius: 0.5vw;
+    font-size: 1vw;
+    background-color: #f9f9f9;
+}
+
+.form-group input:focus, .form-group textarea:focus {
+    outline: 2px solid #F7C301;
+}
+
+.contact-card button {
+    width: 100%;
+    padding: 1vw;
+    background-color: maroon;
+    color: white;
+    border: none;
+    border-radius: 0.5vw;
+    font-size: 1.2vw;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.contact-card button:hover {
+    background-color: #a00000;
+    color: #F7C301;
+}

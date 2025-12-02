@@ -1,0 +1,133 @@
+.header-container
+{
+    display: flex;
+    width: 100%;
+    padding: 0.6vw 0;
+    /* CHANGED: Background color to Black */
+    background-color: black; 
+    align-items: center;
+}
+
+.header-container img
+{
+    width: 5vw;
+    height: 4.5vw;
+    margin-left: 2vw;
+}
+
+.site-name
+{
+    display: flex;
+    flex-direction: column;
+    margin-left: 1vw;
+    margin-bottom: 0.5vw;
+    justify-content: center;
+    text-decoration: none;
+}
+
+.site-name h1
+{
+    margin: 0;
+    font-size: 2.5vw;
+    /* CHANGED: Main title color to White so it shows on black bg */
+    color: white; 
+}
+
+.site-name h2
+{
+    margin: 0;
+    font-size: 1.1vw;
+    color: gold; /* Gold still looks good on black */
+}
+
+.header-container nav
+{
+    display: flex;
+    align-self: center;
+    margin-left: 8vw;
+    font-size: 1.1vw;
+    font-weight: 600;
+}
+
+.header-container ul
+{
+    display: flex;
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    gap: 2vw;
+}
+
+.header-container nav a
+{
+    padding: 0.5vw 1vw;
+    border-radius: 1vw;
+    text-decoration: none;
+    /* CHANGED: Navigation link color to White */
+    color: white; 
+}
+
+.header-container nav a:hover
+{
+    text-decoration: underline;
+    text-decoration-color: gold; /* Changed hover underline to Gold */
+    text-decoration-thickness: 0.2vw;
+    text-underline-offset: 0.5vw;
+    color: gold; /* Changed hover text to Gold */
+}
+
+.auth-buttons
+{
+    display: flex;
+    align-self: center;
+    margin-left: auto; 
+    margin-right: 4vw;
+    gap: 1vw;
+    font-size: 1.1vw;
+}
+
+.auth-buttons a, .auth-buttons button
+{
+    padding: 0.75vw 2vw;
+    border: none;
+    border-radius: 1vw;
+    text-decoration: none;
+    font-weight: 600;
+    box-shadow: rgba(0, 0, 0, 0.5) 0.1vw 0.1vw 0.2vw;
+    cursor: pointer;
+}
+
+/* Login Button */
+.auth-buttons a:first-child
+{
+    
+    color: maroon;
+    background-color: gold;
+}
+
+/* Register & Logout Buttons */
+.auth-buttons a:last-child, .auth-buttons button
+{
+    
+    color: white;
+    background-color: maroon;
+    border: 1px solid white; 
+}
+
+.auth-buttons button
+{
+    font-size: 1.1vw;
+}
+
+.auth-buttons a:first-child:hover
+{
+    color: black;
+    background-color: #ffd700; 
+}
+
+.auth-buttons a:last-child:hover, .auth-buttons button:hover
+{
+    background-color: #a00000;
+    color: gold;
+    border-color: gold;
+}

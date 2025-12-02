@@ -1,0 +1,105 @@
+.registerrole-container {
+    display: flex;
+    flex-direction: column;
+    padding: 4vw 0;
+    align-items: center;
+    background-color: maroon;
+    min-height: 90vh;
+}
+
+.registerrole-container form {
+    display: flex;
+    flex-direction: column;
+    width: 40%;
+    padding: 3vw 4vw;
+    border-radius: 1vw;
+    align-items: center;
+    background-color: #FFF;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.25);
+}
+
+.registerrole-container h1 {
+    margin: 0;
+    margin-bottom: 1vw;
+    font-size: 2vw;
+    color: maroon;
+}
+
+.registerrole-container p {
+    margin: 0;
+    margin-bottom: 2vw;
+    font-size: 1.2vw;
+    color: #666;
+}
+
+.registerrole-container hr {
+    width: 100%;
+    margin-bottom: 2vw;
+    border-top: 1px solid #ccc;
+}
+
+.register-section {
+    width: 100%;
+    margin-bottom: 2vw;
+}
+
+.rs-header {
+    display: flex;
+    align-items: center;
+    gap: 1vw;
+    margin-bottom: 1vw;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 0.5vw;
+}
+
+.rs-header img { width: 1.5vw; }
+.rs-header h2 { margin: 0; font-size: 1.3vw; color: #333; }
+
+.register-input {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 1vw;
+    width: 100%;
+}
+
+.register-input label {
+    font-size: 1vw;
+    font-weight: 600;
+    margin-bottom: 0.5vw;
+}
+
+.register-input input {
+    padding: 0.75vw;
+    border: 1px solid #ccc;
+    border-radius: 0.5vw;
+    font-size: 1vw;
+    background-color: #f9f9f9;
+}
+
+.register-buttons {
+    display: flex;
+    gap: 1vw;
+    margin-top: 2vw;
+    width: 100%;
+    justify-content: center;
+}
+
+.register-buttons button {
+    padding: 0.75vw 2vw;
+    border-radius: 0.5vw;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 1.1vw;
+}
+
+.register-buttons button:first-child {
+    background-color: white;
+    border: 1px solid maroon;
+    color: maroon;
+}
+
+.register-buttons button:last-child {
+    background-color: maroon;
+    border: none;
+    color: white;
+}

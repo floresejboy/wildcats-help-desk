@@ -1,0 +1,70 @@
+.register-container {
+    display: flex;
+    flex-direction: column;
+    height: 90vh;
+    padding: 4vw 0;
+    align-items: center;
+    background-color: maroon;
+}
+
+.register-container > div {
+    display: flex;
+    flex-direction: column;
+    width: 35%;
+    padding: 4vw;
+    border-radius: 1vw;
+    align-items: center;
+    background-color: #FFF;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.25);
+    text-align: center;
+}
+
+.register-container h1 {
+    margin: 0;
+    margin-bottom: 1vw;
+    font-size: 2.2vw;
+    color: maroon;
+}
+
+.register-container p {
+    margin: 0;
+    margin-bottom: 2vw;
+    font-size: 1.2vw;
+    color: #555;
+}
+
+.register-container hr {
+    width: 80%;
+    margin-bottom: 3vw;
+    border-top: 1px solid #ddd;
+}
+
+.register-container a {
+    display: flex;
+    width: 70%;
+    padding: 1vw 0;
+    margin: 0.5vw 0;
+    border: 2px solid maroon;
+    border-radius: 0.5vw;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1.2vw;
+    background-color: white;
+    color: maroon;
+    transition: all 0.2s ease;
+}
+
+.register-container a:hover {
+    background-color: maroon;
+    color: gold;
+    border-color: gold;
+}
+
+.register-container p:last-of-type {
+    margin: 1vw 0;
+    font-weight: bold;
+    color: #999;
+}

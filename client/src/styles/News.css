@@ -1,0 +1,71 @@
+.news-container {
+    display: flex;
+    flex-direction: column;
+    padding: 4vw;
+    min-height: 90vh;
+    background-color: #f0f0f0;
+    align-items: center;
+}
+
+.news-container h1 {
+    color: maroon;
+    font-size: 2.5vw;
+    margin-bottom: 3vw;
+    border-bottom: 4px solid #F7C301;
+    padding-bottom: 10px;
+}
+
+.news-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 2vw;
+    width: 80%;
+}
+
+.news-card {
+    background-color: white;
+    padding: 2vw;
+    border-radius: 1vw;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+    border-left: 0.5vw solid maroon;
+}
+
+.news-card:hover {
+    transform: translateY(-5px);
+}
+
+.news-date {
+    font-size: 0.9vw;
+    color: #F7C301; /* Gold */
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.news-card h3 {
+    color: maroon;
+    font-size: 1.5vw;
+    margin: 1vw 0;
+}
+
+.news-card p {
+    color: #555;
+    font-size: 1vw;
+    line-height: 1.5;
+    margin-bottom: 1.5vw;
+}
+
+.news-card button {
+    background-color: white;
+    border: 2px solid maroon;
+    color: maroon;
+    padding: 0.5vw 1.5vw;
+    font-weight: bold;
+    border-radius: 0.5vw;
+    cursor: pointer;
+}
+
+.news-card button:hover {
+    background-color: maroon;
+    color: white;
+}

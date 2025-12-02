@@ -1,0 +1,103 @@
+.dashboard-container {
+    display: flex;
+    flex-direction: column;
+    min-height: 80vh;
+    padding-top: 4vw;
+    padding-bottom: 4vw;
+    border-top: 0.2vw solid maroon;
+}
+
+.dashboard-container h1 {
+    margin: 0;
+    margin-left: 8vw;
+    margin-bottom: 4vw;
+    font-size: 2vw;
+    color: maroon;
+}
+
+.dashboard-container h2 {
+    margin: 0;
+    margin-left: 8vw;
+    margin-bottom: 1vw;
+    font-size: 1.5vw;
+}
+
+.tickets-table {
+    width: 85%;
+    margin: 0 auto;
+    margin-bottom: 6vw;
+    border: 0.1vw solid #CCC;
+    border-collapse: collapse;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.25);
+    background-color: white;
+}
+
+.tickets-table tr {
+    border-bottom: 0.1vw solid #CCC;
+}
+
+.tickets-table tr:nth-child(2n) {
+    background-color: #EEE;
+}
+
+.tickets-table th {
+    padding: 0.5vw 1vw;
+    text-align: left;
+    font-size: 1.1vw;
+    background-color: maroon;
+    color: #FFF;
+}
+
+.tickets-table td {
+    padding: 0.5vw 1vw;
+    font-size: 1vw;
+    text-align: left;
+}
+
+/* Action Buttons in Table */
+.action-btn {
+    padding: 0.4vw 1vw;
+    border: none;
+    border-radius: 0.25vw;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.9vw;
+    color: white;
+    margin-right: 0.5vw;
+}
+
+.btn-resolve { background-color: green; }
+.btn-resolve:hover { background-color: darkgreen; }
+
+/* Form Styles for Student Dashboard */
+.ticket-form {
+    display: flex;
+    width: 85%;
+    margin: 0 auto 3vw auto;
+    padding: 2vw;
+    border: 0.1vw solid maroon;
+    border-radius: 1vw;
+    background-color: #FFF;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.25);
+    align-items: center;
+    gap: 1vw;
+}
+
+.ticket-form select, .ticket-form input {
+    padding: 0.5vw;
+    border: 0.1vw solid #666;
+    border-radius: 0.5vw;
+    font-size: 1vw;
+    background-color: #DDD;
+}
+
+.ticket-form button {
+    padding: 0.6vw 2vw;
+    font-weight: 600;
+    font-size: 1.1vw;
+    border: none;
+    border-radius: 0.5vw;
+    background-color: maroon;
+    color: white;
+    cursor: pointer;
+}

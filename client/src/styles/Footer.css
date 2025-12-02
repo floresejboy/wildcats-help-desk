@@ -1,0 +1,16 @@
+.footer-container {
+    display: flex;
+    width: 100%;
+    height: 60px; 
+    border-top: 4px solid #F7C301; /* Gold Border Top */
+    border-bottom: 4px solid #F7C301; /* Gold Border Bottom */
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    font-weight: bold;
+    background-color: black; /* Black Background */
+    color: #F7C301; /* Gold Text */
+    
+    /* This ensures it handles overflow correctly if the page is short */
+    margin-top: auto; 
+}
